@@ -23,6 +23,6 @@ My main portfolio page.
 Live Demo: https://tajoportfolio.netlify.app/
 ## 6.lovers truth and dare questions. 
 live demo:
-exactly-370-questions.lovable.app
+https://exactly-370-questions.lovable.app/
 ---
 Made by Bukenya | Tajo
