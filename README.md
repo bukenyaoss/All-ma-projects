@@ -20,7 +20,7 @@ Live Demo: https://tajo-memory-match-ga-lnzv.bolt.host
 
 ## 5. Tajo Portfolio 🌐
 My main portfolio page.
-Live Demo: https://tajoportfolio.netlify.app/
+Live Demo: https://tajocreates.bolt.host/
 ## 6.lovers truth and dare questions. 
 live demo:
 https://exactly-370-questions.lovable.app/
