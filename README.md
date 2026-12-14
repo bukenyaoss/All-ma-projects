@@ -12,7 +12,7 @@ Live Demo: https://tajo-word-quest.base44.app
 
 ## 3. Tajo World Games Create 🎮
 My games hub - still updating, more games coming soon!
-Live Demo: https://tajo-worldgamescreate.vercel.app/
+Live Demo: https://truthordarefriends.base44.app
 
 ## 4. Tajo Memory Match 🧠
 Memory matching card game.
